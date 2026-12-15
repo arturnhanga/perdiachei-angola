@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <!-- Fundo orgânico unDraw -->
+  <rect width="800" height="600" fill="#F4F5F6" />
+  <path
+    d="M118 462C74 374 108 232 204 166C298 101 446 95 552 146C658 197 720 315 684 416C648 518 512 534 388 530C264 526 162 550 118 462Z"
+    fill="#E6E8EC"
+  />
+  <!-- Linha de chão -->
+  <ellipse cx="400" cy="492" rx="285" ry="14" fill="#D5D8DF" />
+
+  <!-- Elementos botânicos laterais estilo unDraw -->
+  <path d="M126 488C126 422 144 378 168 342" stroke="#2F2E41" stroke-width="3" stroke-linecap="round" />
+  <path d="M138 416C116 402 104 378 112 362C128 364 142 386 138 416Z" fill="#B74712" opacity="0.85" />
+  <path d="M148 380C170 368 186 346 178 330C160 332 148 354 148 380Z" fill="#2F2E41" opacity="0.22" />
+
+  <!-- Cartão central flutuante (interface de registo de achados) -->
+  <rect x="242" y="128" width="316" height="248" rx="14" fill="#FFFFFF" stroke="#D5D8DF" stroke-width="2" />
+  <rect x="270" y="158" width="128" height="14" rx="7" fill="#B74712" />
+  <rect x="270" y="186" width="218" height="10" rx="5" fill="#E6E8EC" />
+  <rect x="270" y="206" width="174" height="10" rx="5" fill="#E6E8EC" />
+
+  <!-- Mini cartões no painel -->
+  <rect x="270" y="236" width="260" height="52" rx="8" fill="#F4F5F6" />
+  <circle cx="298" cy="262" r="14" fill="#B74712" opacity="0.16" />
+  <path d="M298 253C294.1 253 291 256.1 291 260C291 265.2 298 272 298 272C298 272 305 265.2 305 260C305 256.1 301.9 253 298 253Z" fill="#B74712" />
+  <circle cx="298" cy="260" r="2.8" fill="#FFFFFF" />
+  <rect x="324" y="250" width="118" height="9" rx="4.5" fill="#2F2E41" />
+  <rect x="324" y="266" width="84" height="7" rx="3.5" fill="#9CA3AF" />
+  <path d="M500 262L506 268L516 256" stroke="#B74712" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="270" y="300" width="260" height="52" rx="8" fill="#F4F5F6" />
+  <rect x="285" y="314" width="26" height="24" rx="5" fill="#2F2E41" />
+  <rect x="324" y="314" width="136" height="9" rx="4.5" fill="#2F2E41" />
+  <rect x="324" y="330" width="96" height="7" rx="3.5" fill="#9CA3AF" />
+
+  <!-- Lupa grande em destaque (símbolo de pesquisa e recuperação) -->
+  <circle cx="526" cy="186" r="46" fill="#FFFFFF" stroke="#2F2E41" stroke-width="6" />
+  <circle cx="526" cy="186" r="34" fill="#B74712" opacity="0.12" />
+  <path d="M558 218L594 254" stroke="#2F2E41" stroke-width="10" stroke-linecap="round" />
+  <path d="M510 186L521 197L544 174" stroke="#B74712" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Personagem à esquerda (quem encontrou e entrega o objecto) -->
+  <!-- Pernas -->
+  <path d="M214 374L202 484H220L234 388" fill="#2F2E41" />
+  <path d="M242 374L254 484H272L260 374" fill="#2F2E41" />
+  <ellipse cx="210" cy="486" rx="14" ry="6" fill="#18181B" />
+  <ellipse cx="264" cy="486" rx="14" ry="6" fill="#18181B" />
+  <!-- Tronco -->
+  <path d="M204 282C204 268 216 260 232 260C248 260 262 268 264 284L268 378H202L204 282Z" fill="#B74712" />
+  <!-- Braço segurando pasta/carteira -->
+  <path d="M254 278L300 314L290 326L244 294" fill="#B74712" />
+  <circle cx="298" cy="322" r="8" fill="#A66E4E" />
+  <rect x="292" y="302" width="38" height="28" rx="4" fill="#2F2E41" transform="rotate(-12 292 302)" />
+  <!-- Cabeça -->
+  <circle cx="233" cy="232" r="22" fill="#A66E4E" />
+  <path d="M211 228C211 211 224 202 238 204C250 206 256 216 255 228C244 220 225 220 211 228Z" fill="#2F2E41" />
+
+  <!-- Personagem à direita (quem recupera o objecto com alívio) -->
+  <!-- Pernas -->
+  <path d="M562 380L550 484H568L582 394" fill="#2F2E41" />
+  <path d="M590 380L604 484H622L608 380" fill="#2F2E41" />
+  <ellipse cx="558" cy="486" rx="14" ry="6" fill="#18181B" />
+  <ellipse cx="614" cy="486" rx="14" ry="6" fill="#18181B" />
+  <!-- Tronco -->
+  <path d="M554 288C554 272 568 264 584 264C602 264 614 274 616 290L618 384H552L554 288Z" fill="#3F3F46" />
+  <!-- Braço estendido -->
+  <path d="M562 284L516 318L526 330L572 298" fill="#3F3F46" />
+  <circle cx="518" cy="324" r="8" fill="#C68B59" />
+  <!-- Cabeça -->
+  <circle cx="585" cy="236" r="22" fill="#C68B59" />
+  <path d="M563 232C564 214 576 206 592 208C605 210 610 222 608 234C598 224 576 224 563 232Z" fill="#2F2E41" />
+
+  <!-- Pin de localização acima do painel -->
+  <path d="M400 72C382.3 72 368 86.3 368 104C368 128 400 158 400 158C400 158 432 128 432 104C432 86.3 417.7 72 400 72Z" fill="#B74712" />
+  <circle cx="400" cy="103" r="11" fill="#FFFFFF" />
+</svg>

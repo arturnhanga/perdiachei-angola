@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F4F5F6" />
+  <path d="M126 364C88 282 134 152 232 110C330 68 456 102 504 184C552 266 512 362 426 396C340 430 164 446 126 364Z" fill="#E6E8EC" />
+  <ellipse cx="320" cy="404" rx="170" ry="12" fill="#D5D8DF" />
+
+  <!-- Ondas de sinal / localização -->
+  <circle cx="320" cy="240" r="134" stroke="#B74712" stroke-width="2" stroke-dasharray="8 8" opacity="0.35" />
+  <circle cx="320" cy="240" r="168" stroke="#2F2E41" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.2" />
+
+  <!-- Corpo do telemóvel -->
+  <rect x="238" y="96" width="164" height="292" rx="24" fill="#2F2E41" />
+  <rect x="250" y="114" width="140" height="252" rx="14" fill="#FFFFFF" />
+  <rect x="292" y="103" width="56" height="5" rx="2.5" fill="#52525B" />
+
+  <!-- Conteúdo do ecrã sem dados pessoais -->
+  <rect x="268" y="138" width="104" height="86" rx="10" fill="#FDF3EE" />
+  <path d="M320 156C308.4 156 299 165.4 299 177C299 192.8 320 212 320 212C320 212 341 192.8 341 177C341 165.4 331.6 156 320 156Z" fill="#B74712" />
+  <circle cx="320" cy="177" r="7" fill="#FFFFFF" />
+
+  <rect x="268" y="242" width="104" height="12" rx="6" fill="#2F2E41" />
+  <rect x="268" y="264" width="84" height="9" rx="4.5" fill="#D5D8DF" />
+  <rect x="268" y="282" width="96" height="9" rx="4.5" fill="#D5D8DF" />
+  <rect x="268" y="312" width="104" height="32" rx="8" fill="#B74712" />
+  <rect x="294" y="324" width="52" height="8" rx="4" fill="#FFFFFF" />
+</svg>

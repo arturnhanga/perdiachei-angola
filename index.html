@@ -1,0 +1,1539 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PerdiAchei Angola — Perdeu? Encontrou? Vamos ajudar a recuperar.</title>
+    <meta
+      name="description"
+      content="Plataforma angolana para comunicar e recuperar documentos e objectos perdidos ou achados com segurança, moderação e respeito pela privacidade."
+    />
+    <meta property="og:title" content="PerdiAchei Angola — Perdeu? Encontrou? Vamos ajudar a recuperar." />
+    <meta
+      property="og:description"
+      content="Plataforma angolana para comunicar e recuperar documentos e objectos perdidos ou achados com segurança, moderação e respeito pela privacidade."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Tipografia editorial e funcional (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Folha de estilos principal (100% HTML5 + CSS3, sem JavaScript) -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Salto directo para o conteúdo principal (Acessibilidade) -->
+    <a class="skip-link" href="#inicio">Saltar para o conteúdo principal</a>
+
+    <!-- =========================================================
+         CABEÇALHO E NAVEGAÇÃO PRINCIPAL (Contrato de 3 Zonas)
+         ========================================================= -->
+    <header class="site-header" id="topo">
+      <!-- Controlo CSS puro para abrir/fechar o menu em ecrãs pequenos -->
+      <input
+        type="checkbox"
+        id="mobile-menu-checkbox"
+        class="mobile-menu-checkbox"
+        aria-label="Alternar menu de navegação móvel"
+      />
+
+      <div class="container header-inner">
+        <!-- Zona 1: Logótipo / Marca -->
+        <a href="#inicio" class="brand-lockup" aria-label="PerdiAchei Angola — Início">
+          <svg
+            class="brand-mark"
+            width="28"
+            height="28"
+            viewBox="0 0 28 28"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="28" height="28" rx="7" fill="#B74712" />
+            <circle cx="12.5" cy="12.5" r="5.25" stroke="#FFFFFF" stroke-width="2.1" />
+            <path
+              d="M16.4 16.4L20.5 20.5"
+              stroke="#FFFFFF"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+            <circle cx="12.5" cy="12.5" r="1.6" fill="#FFFFFF" />
+          </svg>
+          <span class="brand-name">PerdiAchei Angola</span>
+        </a>
+
+        <!-- Zona 2: Links de navegação (desktop) -->
+        <nav class="main-nav" aria-label="Navegação principal">
+          <a href="#inicio" class="nav-link">Início</a>
+          <a href="#como-funciona" class="nav-link">Como funciona</a>
+          <a href="#anuncios" class="nav-link">Anúncios</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#contactos" class="nav-link">Contactos</a>
+        </nav>
+
+        <!-- Zona 3: Acção primária + botão menu móvel -->
+        <div class="header-actions">
+          <a href="#publicar" class="btn btn-primary btn-sm header-cta">Publicar anúncio</a>
+          <label
+            for="mobile-menu-checkbox"
+            class="mobile-menu-btn"
+            aria-label="Abrir ou fechar menu de navegação"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M4 7H20M4 12H20M4 17H20"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </label>
+        </div>
+      </div>
+
+      <!-- Menu móvel controlado por CSS puro -->
+      <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+        <nav class="container mobile-nav-list" aria-label="Navegação móvel">
+          <a href="#inicio" class="mobile-nav-link">Início</a>
+          <a href="#como-funciona" class="mobile-nav-link">Como funciona</a>
+          <a href="#anuncios" class="mobile-nav-link">Anúncios disponíveis</a>
+          <a href="#sobre" class="mobile-nav-link">Sobre o projecto</a>
+          <a href="#contactos" class="mobile-nav-link">Contactos</a>
+          <a href="#publicar" class="btn btn-primary mobile-nav-cta">Publicar anúncio</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- =========================================================
+           1. PÁGINA INICIAL / SECÇÃO HERO
+           ========================================================= -->
+      <section class="hero-section" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">Plataforma Cívica de Recuperação em Angola</p>
+            <h1 class="hero-title">Perdeu? Encontrou? Vamos ajudar a recuperar.</h1>
+            <p class="hero-description">
+              O <strong>PerdiAchei Angola</strong> aproxima cidadãos que perderam documentos ou
+              objectos pessoais de quem os encontrou, com moderação editorial mensal e protecção
+              rigorosa dos seus dados.
+            </p>
+
+            <!-- Botões principais solicitados -->
+            <div class="hero-cta-group">
+              <a href="#publicar" class="btn btn-primary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                  <path
+                    d="M20 20L16.2 16.2"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                Perdi um objecto
+              </a>
+
+              <a href="#publicar" class="btn btn-secondary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M20 6L9 17L4 12"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Encontrei um objecto
+              </a>
+            </div>
+
+            <div class="hero-meta-strip">
+              <span>21 províncias abrangidas</span>
+              <span aria-hidden="true">·</span>
+              <span>Revisão humana antes da publicação</span>
+              <span aria-hidden="true">·</span>
+              <span>Dados pessoais ocultos</span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-image-frame">
+              <img
+                src="./undraw-hero.svg"
+                alt="Ilustração de cidadãos recuperando documentos e objectos perdidos em Angola"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           2. SECÇÃO COMO FUNCIONA
+           ========================================================= -->
+      <section class="section-surface" id="como-funciona">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Processo Transparente</p>
+            <h2 class="section-title">Como funciona a recuperação</h2>
+            <p class="section-subtitle">
+              Cada registo passa por validação manual para garantir que nenhum dado sensível seja
+              exposto ao público.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">01.</span>
+                <svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 20H21M16.5 3.5A2.12 2.12 0 0 1 19.5 6.5L7 19L3 20L4 16L16.5 3.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="step-title">Comunique a perda ou achado</h3>
+              <p class="step-text">
+                Preencha o formulário indicando se perdeu ou encontrou o objecto, a província, o
+                município e as características gerais.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">02.</span>
+                <svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 3L4 6.5V12C4 16.97 7.42 21.6 12 23C16.58 21.6 20 16.97 20 12V6.5L12 3Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 12L11 14L15 10"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="step-title">Análise e protecção de dados</h3>
+              <p class="step-text">
+                O administrador recebe o pedido por email, verifica a conformidade e remove
+                qualquer número de documento, telefone ou endereço privado.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">03.</span>
+                <svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect
+                    x="3"
+                    y="4"
+                    width="18"
+                    height="17"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M8 2V6M16 2V6M3 10H21"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="step-title">Publicação mensal aprovada</h3>
+              <p class="step-text">
+                Uma vez por mês, a listagem pública é actualizada apenas com os anúncios aprovados,
+                retirando ou marcando os itens já recuperados.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">04.</span>
+                <svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M17 8L21 12M21 12L17 16M21 12H9M9 4H5C3.895 4 3 4.895 3 6V18C3 19.105 3.895 20 5 20H9"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="step-title">Contacto seguro e devolução</h3>
+              <p class="step-text">
+                Quem reconhece um objecto solicita contacto através da moderação, garantindo
+                verificação de posse antes da entrega.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           3. SECÇÃO ANÚNCIOS DISPONÍVEIS / RECENTES (FILTROS CSS PURO)
+           ========================================================= -->
+      <section class="section-white" id="anuncios">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header">
+              <p class="section-kicker">Actualização Mensal · Apenas Anúncios Aprovados</p>
+              <h2 class="section-title">Anúncios disponíveis e recentes</h2>
+              <p class="section-subtitle">
+                Os registos abaixo são <strong>exemplos de demonstração</strong> para ilustrar como
+                os anúncios aprovados são apresentados ao público após revisão do administrador.
+              </p>
+            </div>
+            <div class="demo-notice-box" role="note">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path
+                  d="M12 8V12.5M12 16H12.01"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span>
+                <strong>Modo Demonstração:</strong> Todos os anúncios listados abaixo são
+                ilustrativos. Novos envios passam primeiro por revisão por email.
+              </span>
+            </div>
+          </div>
+
+          <!-- Controlos de filtro em HTML5 + CSS3 puro (sem JavaScript) -->
+          <input type="radio" name="filtro-tipo" id="filtro-todos" class="css-filter-input" checked />
+          <input type="radio" name="filtro-tipo" id="filtro-perdido" class="css-filter-input" />
+          <input type="radio" name="filtro-tipo" id="filtro-encontrado" class="css-filter-input" />
+
+          <input type="radio" name="filtro-cat" id="cat-todas" class="css-filter-input" checked />
+          <input type="radio" name="filtro-cat" id="cat-documentos" class="css-filter-input" />
+          <input type="radio" name="filtro-cat" id="cat-telemovel" class="css-filter-input" />
+          <input type="radio" name="filtro-cat" id="cat-carteira" class="css-filter-input" />
+          <input type="radio" name="filtro-cat" id="cat-chaves" class="css-filter-input" />
+          <input type="radio" name="filtro-cat" id="cat-mochila" class="css-filter-input" />
+
+          <input type="checkbox" id="filtro-recuperados" class="css-filter-input" checked />
+
+          <!-- Painel visual de filtros -->
+          <div class="filters-panel" aria-label="Filtrar anúncios aprovados">
+            <div class="filters-top-row">
+              <div class="filter-block">
+                <span class="filter-label">Filtrar por tipo</span>
+                <div class="type-filter-group" role="group" aria-label="Tipo de anúncio">
+                  <label for="filtro-todos" class="filter-tab">Todos</label>
+                  <label for="filtro-perdido" class="filter-tab">Perdidos</label>
+                  <label for="filtro-encontrado" class="filter-tab">Encontrados</label>
+                </div>
+              </div>
+
+              <div class="filter-block">
+                <span class="filter-label">Filtrar por categoria</span>
+                <div class="type-filter-group category-filter-group" role="group" aria-label="Categoria do objecto">
+                  <label for="cat-todas" class="filter-tab">Todas</label>
+                  <label for="cat-documentos" class="filter-tab">Documentos</label>
+                  <label for="cat-telemovel" class="filter-tab">Telemóvel</label>
+                  <label for="cat-carteira" class="filter-tab">Carteira</label>
+                  <label for="cat-chaves" class="filter-tab">Chaves</label>
+                  <label for="cat-mochila" class="filter-tab">Mochila</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="filters-bottom-row">
+              <label class="checkbox-inline" for="filtro-recuperados">
+                <span class="custom-check-box" aria-hidden="true"></span>
+                <span>Incluir exemplo marcado como recuperado</span>
+              </label>
+              <span class="results-count">
+                Exemplos de demonstração aprovados · Actualização mensal manual pelo administrador
+              </span>
+            </div>
+          </div>
+
+          <!-- Grelha de cartões de anúncios (Apenas exemplos de demonstração aprovados) -->
+          <div class="ads-grid">
+            <!-- Cartão 1 -->
+            <article class="ad-card" data-tipo="Encontrado" data-cat="mochila" data-estado="Disponível">
+              <div class="ad-media">
+                <img
+                  src="./undraw-mochila.svg"
+                  alt="Ilustração unDraw de mochila executiva com marcador de localização"
+                />
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-encontrado">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Encontrado
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>03 Dez 2026</span>
+                </div>
+                <h3 class="ad-title">Mochila cinzenta com detalhes em pele castanha</h3>
+                <p class="ad-location">Luanda — Talatona</p>
+                <p class="ad-summary">
+                  Mochila de lona escura com alças e bolso frontal em couro castanho, encontrada numa
+                  viatura de transporte colectivo.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Mochila e bolsas</span>
+                  <a href="#detalhe-pa-demo-001" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cartão 2 -->
+            <article class="ad-card" data-tipo="Perdido" data-cat="documentos" data-estado="Disponível">
+              <div class="ad-media">
+                <div class="ad-media-placeholder">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M12 3L4 6.5V12C4 16.97 7.42 21.6 12 23C16.58 21.6 20 16.97 20 12V6.5L12 3Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 12L11 14L15 10"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>Documento protegido — fotografia oculta por privacidade</span>
+                </div>
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-perdido">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                      <path d="M20 20L16.2 16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                    Perdido
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>01 Dez 2026</span>
+                </div>
+                <h3 class="ad-title">Bilhete de Identidade (Iniciais A. M. S.)</h3>
+                <p class="ad-location">Benguela — Lobito</p>
+                <p class="ad-summary">
+                  Documento nacional perdido dentro de capa plástica transparente. Sem exposição
+                  pública do número do BI por segurança.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Bilhete de Identidade</span>
+                  <a href="#detalhe-pa-demo-002" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cartão 3 -->
+            <article class="ad-card" data-tipo="Encontrado" data-cat="carteira" data-estado="Disponível">
+              <div class="ad-media">
+                <img
+                  src="./undraw-carteira.svg"
+                  alt="Ilustração unDraw de carteira protegida com selo de verificação"
+                />
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-encontrado">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Encontrado
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>28 Nov 2026</span>
+                </div>
+                <h3 class="ad-title">Carteira dobrável em pele castanha escura</h3>
+                <p class="ad-location">Huíla — Lubango</p>
+                <p class="ad-summary">
+                  Carteira clássica em couro castanho com costuras claras, recolhida no passeio em
+                  frente ao edifício comercial.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Carteira</span>
+                  <a href="#detalhe-pa-demo-003" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cartão 4 -->
+            <article class="ad-card" data-tipo="Perdido" data-cat="telemovel" data-estado="Disponível">
+              <div class="ad-media">
+                <img
+                  src="./undraw-telemovel.svg"
+                  alt="Ilustração unDraw de telemóvel com indicador de localização"
+                />
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-perdido">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                      <path d="M20 20L16.2 16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                    Perdido
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>06 Dez 2026</span>
+                </div>
+                <h3 class="ad-title">Telemóvel com capa protectora laranja mate</h3>
+                <p class="ad-location">Luanda — Ingombota</p>
+                <p class="ad-summary">
+                  Aparelho smartphone com capa protectora em tom terracota/laranja mate, perdido ao
+                  final da tarde na Marginal.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Telemóvel</span>
+                  <a href="#detalhe-pa-demo-004" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cartão 5 -->
+            <article class="ad-card" data-tipo="Encontrado" data-cat="chaves" data-estado="Disponível">
+              <div class="ad-media">
+                <img
+                  src="./undraw-chaves.svg"
+                  alt="Ilustração unDraw de chaves com porta-chaves laranja"
+                />
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-encontrado">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Encontrado
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>25 Nov 2026</span>
+                </div>
+                <h3 class="ad-title">Molho de chaves de viatura com porta-chaves em couro</h3>
+                <p class="ad-location">Huambo — Huambo</p>
+                <p class="ad-summary">
+                  Comando electrónico de viatura e duas chaves metálicas de residência presos num
+                  porta-chaves castanho.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Chaves</span>
+                  <a href="#detalhe-pa-demo-005" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cartão 6 (Exemplo de anúncio antigo marcado como Recuperado) -->
+            <article class="ad-card" data-tipo="Encontrado" data-cat="documentos" data-estado="Recuperado">
+              <div class="ad-media">
+                <div class="ad-media-placeholder">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M12 3L4 6.5V12C4 16.97 7.42 21.6 12 23C16.58 21.6 20 16.97 20 12V6.5L12 3Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 12L11 14L15 10"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>Documento protegido — fotografia oculta por privacidade</span>
+                </div>
+              </div>
+              <div class="ad-body">
+                <div class="ad-kicker-line">
+                  <span class="ad-type-text is-encontrado">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Encontrado
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>Exemplo de demonstração</span>
+                  <span aria-hidden="true">·</span>
+                  <span>10 Nov 2026</span>
+                  <span aria-hidden="true">·</span>
+                  <span class="ad-status-recovered">Recuperado</span>
+                </div>
+                <h3 class="ad-title">Carta de condução (Iniciais M. C. L.)</h3>
+                <p class="ad-location">Cabinda — Cabinda</p>
+                <p class="ad-summary">
+                  Documento entregue ao titular após validação pela equipa moderadora na
+                  actualização mensal.
+                </p>
+                <div class="ad-card-footer">
+                  <span class="ad-category-text">Carta de condução</span>
+                  <a href="#detalhe-pa-demo-006" class="btn btn-secondary btn-sm">
+                    Consultar detalhes
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Estado vazio controlado por CSS puro quando uma combinação não tem itens -->
+          <div class="empty-state">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6" />
+              <path
+                d="M20 20L16.2 16.2"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+            <h3>Sem exemplos de demonstração nesta combinação</h3>
+            <p>
+              Seleccione "Todos" no tipo ou "Todas" na categoria para visualizar os restantes
+              exemplos aprovados, ou publique um novo anúncio abaixo.
+            </p>
+            <label for="filtro-todos" class="btn btn-secondary">Mostrar todos os tipos</label>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           4. SECÇÃO PUBLICAR ANÚNCIO (HTML5 + FORMSUBMIT)
+           ========================================================= -->
+      <section class="section-surface" id="publicar">
+        <div class="container form-section-layout">
+          <!-- Coluna lateral informativa e regras de privacidade -->
+          <aside class="form-sidebar">
+            <p class="section-kicker">Submissão Moderada</p>
+            <h2 class="section-title">Publicar anúncio</h2>
+            <p class="sidebar-lead">
+              Envie os detalhes do documento ou objecto perdido ou encontrado. O seu pedido será
+              remetido directamente ao administrador para verificação antes de integrar a actualização
+              mensal.
+            </p>
+
+            <div class="privacy-checklist-card">
+              <h3>Regras obrigatórias de segurança e privacidade</h3>
+              <ul class="clean-list">
+                <li>
+                  <strong>Sem contactos públicos:</strong> O seu email e número de telefone nunca
+                  serão exibidos no site público.
+                </li>
+                <li>
+                  <strong>Sem números de identificação:</strong> Nunca escreva o número de BI,
+                  Passaporte, NIF ou Carta de condução nos campos públicos.
+                </li>
+                <li>
+                  <strong>Fotografias seguras:</strong> Caso anexe fotografia de um documento,
+                  oculte obrigatoriamente fotografia de rosto, assinaturas e números pessoais.
+                </li>
+                <li>
+                  <strong>Aprovação manual:</strong> Nenhum anúncio é publicado automaticamente sem
+                  análise prévia da equipa administradora.
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Formulário completo ligado directamente ao FormSubmit -->
+          <div class="form-card">
+            <!-- Formulário completo ligado directamente ao FormSubmit -->
+            <form
+              id="anuncio-form"
+              action="https://formsubmit.co/arturvado711@gmail.com"
+              method="POST"
+              target="_blank"
+              enctype="multipart/form-data"
+            >
+              <!-- Campos ocultos de configuração FormSubmit -->
+              <input
+                type="hidden"
+                name="_subject"
+                value="Novo anúncio recebido - PerdiAchei Angola"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="true" />
+              <input
+                type="text"
+                name="_honey"
+                class="honeypot-field"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <!-- 1. Tipo de anúncio -->
+              <fieldset class="form-group full-width">
+                <legend class="form-label">
+                  1. Tipo de anúncio <span class="required-mark">*</span>
+                </legend>
+                <div class="radio-card-group">
+                  <label class="radio-card" for="tipo-perdi">
+                    <input
+                      type="radio"
+                      id="tipo-perdi"
+                      name="tipo_anuncio"
+                      value="Perdi"
+                      required
+                    />
+                    <span class="radio-card-content">
+                      <strong>Perdi um objecto</strong>
+                      <small>Comunicar perda de documento ou pertence</small>
+                    </span>
+                  </label>
+
+                  <label class="radio-card" for="tipo-encontrei">
+                    <input
+                      type="radio"
+                      id="tipo-encontrei"
+                      name="tipo_anuncio"
+                      value="Encontrei"
+                      required
+                    />
+                    <span class="radio-card-content">
+                      <strong>Encontrei um objecto</strong>
+                      <small>Ajudar a devolver ao legítimo titular</small>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-grid-2">
+                <!-- 2. Nome completo -->
+                <div class="form-group">
+                  <label class="form-label" for="nome_completo">
+                    2. Nome completo <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="nome_completo"
+                    name="nome_completo"
+                    class="form-control"
+                    placeholder="Ex.: António Manuel Mateus"
+                    autocomplete="name"
+                    required
+                    minlength="3"
+                  />
+                </div>
+
+                <!-- 3. Email -->
+                <div class="form-group">
+                  <label class="form-label" for="email">
+                    3. Email <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="Ex.: nome@dominio.ao"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="field-hint">Uso exclusivo da administração (não é publicado).</span>
+                </div>
+
+                <!-- 4. Número de telefone -->
+                <div class="form-group">
+                  <label class="form-label" for="telefone">
+                    4. Número de telefone <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    class="form-control"
+                    placeholder="Ex.: 923 000 000"
+                    autocomplete="tel"
+                    pattern="(\+?244[\s\-]?|00244[\s\-]?)?9[\d\s\-]{8,12}"
+                    title="Indique um número de telefone angolano válido (ex.: 923 000 000 ou +244 923 000 000)"
+                    required
+                  />
+                  <span class="field-hint">Apenas para contacto privado da moderação.</span>
+                </div>
+
+                <!-- 5. Categoria do objecto -->
+                <div class="form-group">
+                  <label class="form-label" for="categoria">
+                    5. Categoria do objecto <span class="required-mark">*</span>
+                  </label>
+                  <select id="categoria" name="categoria" class="form-control" required>
+                    <option value="">Seleccione uma categoria</option>
+                    <option value="Bilhete de Identidade">Bilhete de Identidade</option>
+                    <option value="Passaporte">Passaporte</option>
+                    <option value="Carta de condução">Carta de condução</option>
+                    <option value="Telemóvel">Telemóvel</option>
+                    <option value="Carteira">Carteira</option>
+                    <option value="Chaves">Chaves</option>
+                    <option value="Mochila e bolsas">Mochila e bolsas</option>
+                    <option value="Computadores">Computadores</option>
+                    <option value="Outros objectos">Outros objectos</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- 6. Nome ou descrição curta do objecto -->
+              <div class="form-group">
+                <label class="form-label" for="nome_objecto">
+                  6. Nome ou descrição do objecto <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="nome_objecto"
+                  name="nome_objecto"
+                  class="form-control"
+                  placeholder="Ex.: Carteira de couro castanho ou Bilhete de Identidade em nome de..."
+                  required
+                  minlength="4"
+                  maxlength="120"
+                />
+              </div>
+
+              <div class="form-grid-2">
+                <!-- 7. Província (Todas as 21 províncias oficiais de Angola) -->
+                <div class="form-group">
+                  <label class="form-label" for="provincia">
+                    7. Província <span class="required-mark">*</span>
+                  </label>
+                  <select id="provincia" name="provincia" class="form-control" required>
+                    <option value="">Seleccione a província</option>
+                    <option value="Bengo">Bengo</option>
+                    <option value="Benguela">Benguela</option>
+                    <option value="Bié">Bié</option>
+                    <option value="Cabinda">Cabinda</option>
+                    <option value="Cuando">Cuando</option>
+                    <option value="Cuanza Norte">Cuanza Norte</option>
+                    <option value="Cuanza Sul">Cuanza Sul</option>
+                    <option value="Cubango">Cubango</option>
+                    <option value="Cunene">Cunene</option>
+                    <option value="Huambo">Huambo</option>
+                    <option value="Huíla">Huíla</option>
+                    <option value="Icolo e Bengo">Icolo e Bengo</option>
+                    <option value="Luanda">Luanda</option>
+                    <option value="Lunda Norte">Lunda Norte</option>
+                    <option value="Lunda Sul">Lunda Sul</option>
+                    <option value="Malanje">Malanje</option>
+                    <option value="Moxico">Moxico</option>
+                    <option value="Moxico Leste">Moxico Leste</option>
+                    <option value="Namibe">Namibe</option>
+                    <option value="Uíge">Uíge</option>
+                    <option value="Zaire">Zaire</option>
+                  </select>
+                </div>
+
+                <!-- 8. Município -->
+                <div class="form-group">
+                  <label class="form-label" for="municipio">
+                    8. Município <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="municipio"
+                    name="municipio"
+                    list="lista-municipios"
+                    class="form-control"
+                    placeholder="Escreva ou escolha o município"
+                    required
+                    minlength="2"
+                  />
+                  <datalist id="lista-municipios">
+                    <option value="Ingombota"></option>
+                    <option value="Talatona"></option>
+                    <option value="Kilamba Kiaxi"></option>
+                    <option value="Viana"></option>
+                    <option value="Cacuaco"></option>
+                    <option value="Cazenga"></option>
+                    <option value="Belas"></option>
+                    <option value="Maianga"></option>
+                    <option value="Rangel"></option>
+                    <option value="Catete"></option>
+                    <option value="Sequele"></option>
+                    <option value="Quiçama"></option>
+                    <option value="Cabo Ledo"></option>
+                    <option value="Benguela"></option>
+                    <option value="Lobito"></option>
+                    <option value="Catumbela"></option>
+                    <option value="Huambo"></option>
+                    <option value="Caála"></option>
+                    <option value="Lubango"></option>
+                    <option value="Cabinda"></option>
+                    <option value="Mbanza Kongo"></option>
+                    <option value="Soyo"></option>
+                    <option value="Uíge"></option>
+                    <option value="Dande"></option>
+                    <option value="Cazengo"></option>
+                    <option value="Sumbe"></option>
+                    <option value="Porto Amboim"></option>
+                    <option value="Malanje"></option>
+                    <option value="Cuito"></option>
+                    <option value="Saurimo"></option>
+                    <option value="Chitato"></option>
+                    <option value="Luena"></option>
+                    <option value="Cazombo"></option>
+                    <option value="Luau"></option>
+                    <option value="Moçâmedes"></option>
+                    <option value="Cuanhama"></option>
+                    <option value="Menongue"></option>
+                    <option value="Mavinga"></option>
+                    <option value="Cuito Cuanavale"></option>
+                  </datalist>
+                </div>
+
+                <!-- 9. Local onde perdeu ou encontrou -->
+                <div class="form-group">
+                  <label class="form-label" for="local_ocorrencia">
+                    9. Local onde perdeu ou encontrou <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="local_ocorrencia"
+                    name="local_ocorrencia"
+                    class="form-control"
+                    placeholder="Ex.: Paragem do Largo da Independência, táxi azul e branco..."
+                    required
+                    minlength="3"
+                  />
+                </div>
+
+                <!-- 10. Data da ocorrência -->
+                <div class="form-group">
+                  <label class="form-label" for="data_ocorrencia">
+                    10. Data da ocorrência <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="date"
+                    id="data_ocorrencia"
+                    name="data_ocorrencia"
+                    class="form-control"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- 11. Descrição detalhada -->
+              <div class="form-group">
+                <label class="form-label" for="descricao_detalhada">
+                  11. Descrição detalhada <span class="required-mark">*</span>
+                </label>
+                <textarea
+                  id="descricao_detalhada"
+                  name="descricao_detalhada"
+                  class="form-control form-textarea"
+                  rows="4"
+                  placeholder="Descreva cor, marca, capa, sinais particulares ou circunstâncias. Não inclua números de BI, passaporte, NIF ou contactos privados."
+                  required
+                  minlength="15"
+                ></textarea>
+              </div>
+
+              <!-- 12. Fotografia opcional com aviso de privacidade -->
+              <div class="form-group">
+                <label class="form-label" for="fotografia">
+                  12. Fotografia opcional do objecto
+                </label>
+                <div class="privacy-photo-alert">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M12 9V13M12 17H12.01M10.29 3.86L1.82 18A2 2 0 0 0 3.53 21H20.47A2 2 0 0 0 22.18 18L13.71 3.86A2 2 0 0 0 10.29 3.86Z"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                  <span>
+                    <strong>Aviso importante:</strong> Não envie fotografias que mostrem números de
+                    BI, passaporte, cartas de condução, moradas ou outros dados pessoais visíveis.
+                  </span>
+                </div>
+
+                <div class="file-upload-box">
+                  <input
+                    type="file"
+                    id="fotografia"
+                    name="attachment"
+                    accept="image/jpeg,image/png,image/webp"
+                    class="file-input"
+                  />
+                  <span class="field-hint">Formatos aceites: JPG, PNG ou WEBP.</span>
+                </div>
+              </div>
+
+              <!-- Consentimento de privacidade -->
+              <div class="form-group">
+                <label class="consent-checkbox" for="consentimento_privacidade">
+                  <input
+                    type="checkbox"
+                    id="consentimento_privacidade"
+                    name="consentimento_privacidade"
+                    value="Sim, concordo com a análise e tratamento de dados"
+                    required
+                  />
+                  <span>
+                    Declaro que as informações fornecidas são verdadeiras, não incluem números de
+                    documentos identificáveis nos campos públicos e autorizo o tratamento dos meus
+                    dados pelo <strong>PerdiAchei Angola</strong> exclusivamente para moderação e
+                    mediação da devolução.
+                    <a href="#privacidade-modal" class="btn-link inline-link">
+                      Ler política de privacidade
+                    </a>.
+                  </span>
+                </label>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Enviar anúncio para revisão
+                </button>
+                <span class="submit-note">
+                  Envio protegido via FormSubmit (abre confirmação em nova janela) · Publicação
+                  sujeita a aprovação mensal
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           5. SECÇÃO SOBRE O PROJECTO & ACTUALIZAÇÃO MENSAL
+           ========================================================= -->
+      <section class="section-white" id="sobre">
+        <div class="container about-grid">
+          <div class="about-main">
+            <p class="section-kicker">Missão e Impacto Social</p>
+            <h2 class="section-title">Sobre o PerdiAchei Angola</h2>
+            <p class="about-paragraph">
+              Perder o Bilhete de Identidade, o passaporte, a carta de condução ou instrumentos de
+              trabalho gera custos elevados, atrasos burocráticos e transtornos diários para
+              milhares de famílias em Angola. Ao mesmo tempo, muitos cidadãos encontram estes
+              documentos e objectos sem saber a quem os entregar com segurança.
+            </p>
+            <p class="about-paragraph">
+              O <strong>PerdiAchei Angola</strong> nasce como um ponto de encontro central, simples
+              e gratuito para organizar estes registos em todo o território nacional, reduzindo a
+              dependência de publicações dispersas em redes sociais e combatendo a exposição
+              indevida de dados pessoais.
+            </p>
+          </div>
+
+          <div class="about-details-grid">
+            <article class="info-block">
+              <h3>Sistema de actualização mensal</h3>
+              <p>
+                Na fase inicial, a moderação é 100% manual: os pedidos chegam ao email do
+                administrador, são validados quanto à veracidade e privacidade e, uma vez por mês, os
+                anúncios aprovados passam a constar da listagem pública.
+              </p>
+            </article>
+
+            <article class="info-block">
+              <h3>Gestão de itens recuperados</h3>
+              <p>
+                Assim que uma entrega é confirmada, ou quando um anúncio perde actualidade na revisão
+                mensal seguinte, o registo é marcado como recuperado ou removido da página pública.
+              </p>
+            </article>
+
+            <article class="info-block">
+              <h3>Compromisso de privacidade</h3>
+              <p>
+                Emails, telefones e números de documentos oficiais nunca ficam visíveis a terceiros.
+                Todo o contacto inicial é mediado pela equipa gestora após confirmação de titularidade.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           6. SECÇÃO CONTACTOS
+           ========================================================= -->
+      <section class="section-surface" id="contactos">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <p class="section-kicker">Apoio e Mediação</p>
+            <h2 class="section-title">Contactos</h2>
+            <p class="sidebar-lead">
+              Reconheceu um objecto nos anúncios disponíveis, pretende actualizar o estado de um item
+              já devolvido ou tem dúvidas sobre a plataforma? Envie uma mensagem à administração.
+            </p>
+
+            <dl class="contact-details-list">
+              <div class="contact-detail-item">
+                <dt>Cobertura geográfica</dt>
+                <dd>Todas as 21 províncias da República de Angola</dd>
+              </div>
+              <div class="contact-detail-item">
+                <dt>Sede de coordenação</dt>
+                <dd>Luanda, Angola</dd>
+              </div>
+              <div class="contact-detail-item">
+                <dt>Ciclo de actualização pública</dt>
+                <dd>Mensal (mediante aprovação de cada registo)</dd>
+              </div>
+              <div class="contact-detail-item">
+                <dt>Canal oficial de envio</dt>
+                <dd>Formulário seguro ligado ao email da administração via FormSubmit</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="form-card">
+            <!-- Formulário de contacto ligado ao FormSubmit -->
+            <form
+              id="contacto-form"
+              action="https://formsubmit.co/arturvado711@gmail.com"
+              method="POST"
+              target="_blank"
+            >
+              <input
+                type="hidden"
+                name="_subject"
+                value="Novo contacto recebido - PerdiAchei Angola"
+              />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="true" />
+              <input
+                type="text"
+                name="_honey"
+                class="honeypot-field"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contacto_nome">
+                    Nome completo <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="contacto_nome"
+                    name="nome"
+                    class="form-control"
+                    placeholder="O seu nome"
+                    required
+                    minlength="3"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contacto_email">
+                    Email <span class="required-mark">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="contacto_email"
+                    name="email"
+                    class="form-control"
+                    placeholder="nome@dominio.ao"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contacto_assunto">
+                  Assunto <span class="required-mark">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="contacto_assunto"
+                  name="assunto"
+                  class="form-control"
+                  placeholder="Ex.: Solicitação de contacto sobre anúncio PA-DEMO-001"
+                  required
+                  minlength="4"
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contacto_mensagem">
+                  Mensagem <span class="required-mark">*</span>
+                </label>
+                <textarea
+                  id="contacto_mensagem"
+                  name="mensagem"
+                  class="form-control form-textarea"
+                  rows="4"
+                  placeholder="Indique o código do anúncio (se aplicável) e a sua mensagem sem expor senhas."
+                  required
+                  minlength="10"
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="consent-checkbox" for="contacto_consentimento">
+                  <input
+                    type="checkbox"
+                    id="contacto_consentimento"
+                    name="consentimento"
+                    value="Sim"
+                    required
+                  />
+                  <span>
+                    Autorizo o uso dos meus dados de contacto para resposta a esta mensagem pelo
+                    administrador do PerdiAchei Angola.
+                  </span>
+                </label>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+                <span class="submit-note">
+                  Envio via FormSubmit · Preencha todos os campos obrigatórios (*)
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         RODAPÉ
+         ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-lockup footer-lockup">
+            <svg
+              class="brand-mark"
+              width="24"
+              height="24"
+              viewBox="0 0 28 28"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect width="28" height="28" rx="7" fill="#B74712" />
+              <circle cx="12.5" cy="12.5" r="5.25" stroke="#FFFFFF" stroke-width="2.1" />
+              <path
+                d="M16.4 16.4L20.5 20.5"
+                stroke="#FFFFFF"
+                stroke-width="2.2"
+                stroke-linecap="round"
+              />
+              <circle cx="12.5" cy="12.5" r="1.6" fill="#FFFFFF" />
+            </svg>
+            <span class="brand-name">PerdiAchei Angola</span>
+          </a>
+          <p class="footer-slogan">Perdeu? Encontrou? Vamos ajudar a recuperar.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#anuncios">Anúncios disponíveis</a></li>
+            <li><a href="#publicar">Publicar anúncio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Informações</h4>
+          <ul>
+            <li><a href="#sobre">Sobre o projecto</a></li>
+            <li><a href="#contactos">Contactos</a></li>
+            <li><a href="#privacidade-modal">Privacidade e segurança</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 PerdiAchei Angola. Todos os direitos reservados.</p>
+        <p>Plataforma comunitária moderada · Luanda, Angola</p>
+      </div>
+    </footer>
+
+    <!-- =========================================================
+         MODAIS DE DETALHES EM HTML5 + CSS3 (:target, SEM JAVASCRIPT)
+         ========================================================= -->
+
+    <!-- Modal PA-DEMO-001 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-001" role="dialog" aria-modal="true" aria-labelledby="title-pa-001">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Encontrado · PA-DEMO-001 · Exemplo de demonstração</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <img class="modal-ad-image" src="./undraw-mochila.svg" alt="Ilustração unDraw de mochila executiva" />
+          <h2 class="modal-ad-title" id="title-pa-001">Mochila cinzenta com detalhes em pele castanha</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Encontrado</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Mochila e bolsas</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Luanda — Talatona</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>03 Dez 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Paragem junto ao Centro de Convenções de Talatona</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Mochila executiva em lona cinzenta-carvão e pele castanha, com cadernos de anotações e
+            carregador no interior. Guardada em segurança para entrega mediante confirmação do
+            conteúdo exacto pelo proprietário.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Protecção de privacidade:</strong> Os contactos directos do cidadão não são
+            divulgados publicamente. Utilize o botão abaixo indicando o código PA-DEMO-001.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-secondary">Fechar</a>
+          <a href="#contactos" class="btn btn-primary">Contactar administração</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal PA-DEMO-002 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-002" role="dialog" aria-modal="true" aria-labelledby="title-pa-002">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Perdido · PA-DEMO-002 · Exemplo de demonstração</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <h2 class="modal-ad-title" id="title-pa-002">Bilhete de Identidade (Iniciais A. M. S.)</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Perdido</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Bilhete de Identidade</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Benguela — Lobito</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>01 Dez 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Percurso entre a Restinga e o Mercado Municipal do Lobito</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Bilhete de Identidade pertencente a cidadão com iniciais A. M. S., perdido na zona da
+            Restinga. Por normas de protecção de dados, o número do documento e a fotografia não são
+            exibidos publicamente.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Protecção de privacidade:</strong> Os contactos directos do cidadão não são
+            divulgados publicamente. Utilize o botão abaixo indicando o código PA-DEMO-002.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-secondary">Fechar</a>
+          <a href="#contactos" class="btn btn-primary">Contactar administração</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal PA-DEMO-003 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-003" role="dialog" aria-modal="true" aria-labelledby="title-pa-003">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Encontrado · PA-DEMO-003 · Exemplo de demonstração</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <img class="modal-ad-image" src="./undraw-carteira.svg" alt="Ilustração unDraw de carteira protegida" />
+          <h2 class="modal-ad-title" id="title-pa-003">Carteira dobrável em pele castanha escura</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Encontrado</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Carteira</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Huíla — Lubango</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>28 Nov 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Avenida Dr. António Agostinho Neto, próximo aos Correios</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Carteira em pele castanha escura contendo cartões diversos cujo titular será validado em
+            privado pela moderação antes da devolução presencial no Lubango.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Protecção de privacidade:</strong> Os contactos directos do cidadão não são
+            divulgados publicamente. Utilize o botão abaixo indicando o código PA-DEMO-003.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-secondary">Fechar</a>
+          <a href="#contactos" class="btn btn-primary">Contactar administração</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal PA-DEMO-004 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-004" role="dialog" aria-modal="true" aria-labelledby="title-pa-004">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Perdido · PA-DEMO-004 · Exemplo de demonstração</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <img class="modal-ad-image" src="./undraw-telemovel.svg" alt="Ilustração unDraw de telemóvel" />
+          <h2 class="modal-ad-title" id="title-pa-004">Telemóvel com capa protectora laranja mate</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Perdido</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Telemóvel</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Luanda — Ingombota</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>06 Dez 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Marginal de Luanda, zona do Porto</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Telemóvel perdido nas imediações da Marginal de Luanda no início da noite. Possui capa
+            protectora rígida em laranja escuro e película no ecrã. O proprietário apresentará
+            código IMEI para comprovação.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Protecção de privacidade:</strong> Os contactos directos do cidadão não são
+            divulgados publicamente. Utilize o botão abaixo indicando o código PA-DEMO-004.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-secondary">Fechar</a>
+          <a href="#contactos" class="btn btn-primary">Contactar administração</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal PA-DEMO-005 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-005" role="dialog" aria-modal="true" aria-labelledby="title-pa-005">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Encontrado · PA-DEMO-005 · Exemplo de demonstração</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <img class="modal-ad-image" src="./undraw-chaves.svg" alt="Ilustração unDraw de chaves" />
+          <h2 class="modal-ad-title" id="title-pa-005">Molho de chaves de viatura com porta-chaves em couro</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Encontrado</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Chaves</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Huambo — Huambo</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>25 Nov 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Estacionamento do Jardim da Cultura</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Conjunto de chaves recolhido junto aos bancos do Jardim da Cultura, na cidade do Huambo.
+            Para levantamento será solicitada identificação da marca e descrição do porta-chaves.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Protecção de privacidade:</strong> Os contactos directos do cidadão não são
+            divulgados publicamente. Utilize o botão abaixo indicando o código PA-DEMO-005.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-secondary">Fechar</a>
+          <a href="#contactos" class="btn btn-primary">Contactar administração</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal PA-DEMO-006 -->
+    <div class="modal-backdrop" id="detalhe-pa-demo-006" role="dialog" aria-modal="true" aria-labelledby="title-pa-006">
+      <a href="#anuncios" class="modal-overlay-close" aria-label="Fechar janela de detalhes"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <p class="modal-kicker">Encontrado · PA-DEMO-006 · Exemplo de demonstração · Recuperado</p>
+          <a href="#anuncios" class="modal-close-btn" aria-label="Fechar janela">&times;</a>
+        </div>
+        <div class="modal-body">
+          <h2 class="modal-ad-title" id="title-pa-006">Carta de condução (Iniciais M. C. L.)</h2>
+          <dl class="modal-spec-grid">
+            <div class="modal-spec-item"><dt>Tipo</dt><dd>Encontrado</dd></div>
+            <div class="modal-spec-item"><dt>Categoria</dt><dd>Carta de condução</dd></div>
+            <div class="modal-spec-item"><dt>Província e Município</dt><dd>Cabinda — Cabinda</dd></div>
+            <div class="modal-spec-item"><dt>Data da ocorrência</dt><dd>10 Nov 2026</dd></div>
+            <div class="modal-spec-item full-span"><dt>Local de referência</dt><dd>Terminal rodoviário central de Cabinda</dd></div>
+          </dl>
+          <p class="modal-ad-description">
+            Exemplo de anúncio antigo marcado como "Recuperado" para ilustrar o ciclo mensal de
+            actualização da plataforma. O documento já foi devolvido em segurança ao seu proprietário.
+          </p>
+          <p class="modal-privacy-note">
+            <strong>Estado:</strong> Este registo ilustrativo já foi concluído e devolvido ao titular.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <a href="#anuncios" class="btn btn-primary">Fechar</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal de Política de Privacidade -->
+    <div class="modal-backdrop" id="privacidade-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+      <a href="#publicar" class="modal-overlay-close" aria-label="Fechar política de privacidade"></a>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h2 class="modal-title-only" id="privacy-modal-title">Política de Privacidade e Segurança</h2>
+          <a href="#publicar" class="modal-close-btn" aria-label="Fechar política de privacidade">&times;</a>
+        </div>
+        <div class="modal-body">
+          <div class="privacy-modal-content">
+            <p>
+              O <strong>PerdiAchei Angola</strong> adopta regras estritas para proteger os cidadãos
+              contra fraudes, roubo de identidade e exposição indevida de informação:
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>Sigilo de contactos:</strong> Emails e números de telefone recolhidos nos
+                formulários destinam-se apenas ao administrador e jamais são publicados na página.
+              </li>
+              <li>
+                <strong>Protecção documental:</strong> Números de Bilhete de Identidade,
+                Passaporte, Carta de condução ou dados bancários não são aceites para publicação.
+              </li>
+              <li>
+                <strong>Imagens controladas:</strong> Documentos pessoais não têm fotografias
+                expostas publicamente. Objectos comuns só exibem imagem após revisão.
+              </li>
+              <li>
+                <strong>Publicação mediante aprovação:</strong> Todos os envios passam por análise
+                manual antes da actualização mensal do catálogo público.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="#publicar" class="btn btn-primary">Compreendido</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F4F5F6" />
+  <path d="M138 366C92 292 130 158 228 112C326 66 456 96 504 176C552 256 516 356 432 392C348 428 184 440 138 366Z" fill="#E6E8EC" />
+  <ellipse cx="320" cy="392" rx="185" ry="12" fill="#D5D8DF" />
+
+  <!-- Cartões neutros saindo ligeiramente (sem dados identificáveis) -->
+  <rect x="226" y="138" width="166" height="96" rx="10" fill="#FFFFFF" stroke="#D5D8DF" stroke-width="2" transform="rotate(-8 226 138)" />
+  <rect x="256" y="156" width="84" height="10" rx="5" fill="#E2E4E8" transform="rotate(-8 256 156)" />
+  <rect x="292" y="148" width="162" height="92" rx="10" fill="#2F2E41" transform="rotate(6 292 148)" />
+  <rect x="314" y="172" width="46" height="10" rx="5" fill="#B74712" transform="rotate(6 314 172)" />
+
+  <!-- Corpo da carteira -->
+  <rect x="176" y="182" width="288" height="178" rx="22" fill="#B74712" />
+  <rect x="192" y="198" width="256" height="146" rx="14" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 6" opacity="0.55" />
+
+  <!-- Fecho lateral -->
+  <rect x="386" y="244" width="96" height="54" rx="14" fill="#2F2E41" />
+  <circle cx="412" cy="271" r="10" fill="#FFFFFF" />
+
+  <!-- Selo de verificação -->
+  <circle cx="176" cy="166" r="28" fill="#FFFFFF" stroke="#D5D8DF" stroke-width="2" />
+  <path d="M164 166L173 175L189 157" stroke="#B74712" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

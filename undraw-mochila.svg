@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F4F5F6" />
+  <path d="M124 374C92 300 120 170 212 120C304 70 434 86 498 158C562 230 554 342 478 386C402 430 156 448 124 374Z" fill="#E6E8EC" />
+  <ellipse cx="320" cy="396" rx="180" ry="12" fill="#D5D8DF" />
+
+  <!-- Planta decorativa lateral -->
+  <path d="M148 392C148 340 162 308 180 282" stroke="#2F2E41" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M156 346C136 336 126 318 134 304C148 306 158 324 156 346Z" fill="#B74712" opacity="0.8" />
+
+  <!-- Alça superior da mochila -->
+  <path d="M278 134C278 104 362 104 362 134" stroke="#2F2E41" stroke-width="14" stroke-linecap="round" />
+  <!-- Corpo da mochila -->
+  <rect x="218" y="132" width="204" height="248" rx="44" fill="#2F2E41" />
+  <path d="M218 190C218 154 246 132 282 132H358C394 132 422 154 422 190V212H218V190Z" fill="#3F3F46" />
+  <!-- Bolso frontal em laranja escuro -->
+  <rect x="246" y="236" width="148" height="114" rx="20" fill="#B74712" />
+  <rect x="266" y="258" width="108" height="8" rx="4" fill="#FFFFFF" opacity="0.88" />
+  <!-- Fivelas e fecho -->
+  <rect x="274" y="198" width="14" height="28" rx="4" fill="#FFFFFF" />
+  <rect x="352" y="198" width="14" height="28" rx="4" fill="#FFFFFF" />
+  <!-- Etiqueta de localização -->
+  <circle cx="446" cy="148" r="32" fill="#FFFFFF" stroke="#D5D8DF" stroke-width="2" />
+  <path d="M446 130C437.7 130 431 136.7 431 145C431 156 446 170 446 170C446 170 461 156 461 145C461 136.7 454.3 130 446 130Z" fill="#B74712" />
+  <circle cx="446" cy="145" r="5" fill="#FFFFFF" />
+</svg>
